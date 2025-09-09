@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window
+    x:Class="Exercise1.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Exercise1"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Title="Exercise1">
+
+    <Window.SystemBackdrop>
+        <MicaBackdrop />
+    </Window.SystemBackdrop>
+
+    <StackPanel>
+        <TextBlock x:Name="tblIntro" Text="Calculatrice de notes" FontSize="30"/>
+        <TextBox x:Name="tbxLab" Header="Entrez le note du laboratoire (sur 100)"/>
+        <TextBox x:Name="tbxMiSess" Header="Entrez la note de l'examen de la mi-session (sur 100)"/>
+        <TextBox x:Name="tbxFin" Header="Entrez la note de l'examen final (sur 100)"/>
+        <Button x:Name="btnCalcul" Background="DarkOliveGreen" Foreground="Crimson" FontSize="25" Content="Calculer" Click="btnCalcul_Click"/>
+        <TextBlock x:Name="tblNote" Text="" FontSize="25"/>
+    </StackPanel>
+</Window>

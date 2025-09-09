@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window
+    x:Class="Exercice2.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:Exercice2"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Title="Exercice2">
+
+    <Window.SystemBackdrop>
+        <MicaBackdrop />
+    </Window.SystemBackdrop>
+
+    <StackPanel>
+        <TextBlock x:Name="tblIntro" Text="Calul de prix" FontSize="30"/>
+        <TextBox x:Name="tbxPrix" Header="Entrez le prix du produit"/>
+        <Button x:Name="btn_calcul" Content="calculer" FontSize="15" Margin="0 45 0 50" Click="btn_calcul_Click"/>
+        <TextBlock x:Name="tblBenefice" FontSize="25" />
+    </StackPanel>
+</Window>

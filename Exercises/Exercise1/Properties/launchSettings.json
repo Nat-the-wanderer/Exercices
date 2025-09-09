@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Exercise1 (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "Exercise1 (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
